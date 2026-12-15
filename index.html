@@ -194,37 +194,38 @@
                 <i class="fa-solid fa-chevron-right text-gray-500 group-hover:text-white transition-colors"></i>
             </a>
 
-        </div>
+        
 
-        <div class="w-full">
-            <!-- Tombol Utama -->
-            <button type="button" 
-                    onclick="document.getElementById('menu-kerjasama').classList.toggle('hidden')"
-                    class="glass-button w-full p-3.5 rounded-xl flex items-center justify-between group">
-                <div class="flex items-center gap-3.5">
-                    <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center text-xl">
-                        <i class="fa-solid fa-handshake"></i>
+            <div class="w-full">
+                <!-- Tombol Utama -->
+                <button type="button" 
+                        onclick="document.getElementById('menu-kerjasama').classList.toggle('hidden')"
+                        class="glass-button w-full p-3.5 rounded-xl flex items-center justify-between group">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <div class="text-left">
+                            <span class="block text-sm font-bold text-white group-hover:text-brand-500 transition-colors">Media Partner & Sponsor</span>
+                            <span class="block text-xs text-gray-400">Pilih tim kerjasama yang ingin dihubungi</span>
+                        </div>
                     </div>
-                    <div class="text-left">
-                        <span class="block text-sm font-bold text-white group-hover:text-brand-500 transition-colors">Media Partner & Sponsor</span>
-                        <span class="block text-xs text-gray-400">Pilih tim kerjasama yang ingin dihubungi</span>
-                    </div>
+                    <i class="fa-solid fa-chevron-down text-gray-500 group-hover:text-white transition-colors"></i>
+                </button>
+
+                <!-- Pilihan Nomor (Muncul saat tombol utama diklik) -->
+                <div id="menu-kerjasama" class="hidden mt-2 grid grid-cols-2 gap-2">
+                    <a href="https://wa.me/6288226550371?text=Halo%20Tim%20Compafest,%20kami%20dari%20[Nama%20Media]%20ingin%20mengajukan%20kerjasama%20Media%20Partner." 
+                    target="_blank" rel="noopener noreferrer"
+                    class="glass-button p-2.5 rounded-lg text-center text-xs font-semibold text-amber-400 hover:bg-amber-500/20 transition-colors">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> Media Partner
+                    </a>
+                    <a href="https://wa.me/6288203048478?text=Halo%20Tim%20Compafest,%20kami%20dari%20[Nama%20Perusahaan/Brand]%20ingin%20mengajukan%20kerjasama%20Sponsorship." 
+                    target="_blank" rel="noopener noreferrer"
+                    class="glass-button p-2.5 rounded-lg text-center text-xs font-semibold text-emerald-400 hover:bg-emerald-500/20 transition-colors">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> Sponsorship
+                    </a>
                 </div>
-                <i class="fa-solid fa-chevron-down text-gray-500 group-hover:text-white transition-colors"></i>
-            </button>
-
-            <!-- Pilihan Nomor (Muncul saat tombol utama diklik) -->
-            <div id="menu-kerjasama" class="hidden mt-2 grid grid-cols-2 gap-2">
-                <a href="https://wa.me/6288226550371?text=Halo%20Tim%20Compafest,%20kami%20dari%20[Nama%20Media]%20ingin%20mengajukan%20kerjasama%20Media%20Partner." 
-                target="_blank" rel="noopener noreferrer"
-                class="glass-button p-2.5 rounded-lg text-center text-xs font-semibold text-amber-400 hover:bg-amber-500/20 transition-colors">
-                    <i class="fa-brands fa-whatsapp mr-1"></i> Media Partner
-                </a>
-                <a href="https://wa.me/6288203048478?text=Halo%20Tim%20Compafest,%20kami%20dari%20[Nama%20Perusahaan/Brand]%20ingin%20mengajukan%20kerjasama%20Sponsorship." 
-                target="_blank" rel="noopener noreferrer"
-                class="glass-button p-2.5 rounded-lg text-center text-xs font-semibold text-emerald-400 hover:bg-emerald-500/20 transition-colors">
-                    <i class="fa-brands fa-whatsapp mr-1"></i> Sponsorship
-                </a>
             </div>
         </div>
 
